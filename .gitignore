@@ -1,0 +1,3 @@
+/logs/visitors.json
+/logs/*.tmp
+.env
